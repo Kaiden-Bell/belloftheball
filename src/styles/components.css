@@ -9,7 +9,6 @@
 .p-caption,
 .hero-tagline,
 .nav-link,
-.logo,
 .mobile-links a {
   font-family: var(--font-mono);
   text-transform: uppercase;
@@ -36,16 +35,12 @@
 
 .sidebar-nav .logo {
   display: block;
-  writing-mode: vertical-rl;
-  text-orientation: upright;
-  color: var(--color-warm-ink);
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-decoration: none;
-  transition: color var(--transition-fast);
+  transition: opacity var(--transition-fast);
 }
 
-.sidebar-nav .logo:hover { color: var(--color-ochre-rust); }
+.sidebar-nav .logo:hover { opacity: 0.75; }
+
+.logo img { display: block; }
 
 .nav-links {
   list-style: none;
@@ -154,8 +149,8 @@
 
 .nav-flyout-mark {
   display: block;
-  width: 44px;
-  height: 44px;
+  width: 55px;
+  height: 62px;
   margin-bottom: 1rem;
 }
 
@@ -205,10 +200,6 @@
   background-color: var(--color-parchment);
   z-index: 101;
   border-bottom: 1px solid color-mix(in srgb, var(--color-bottle-green) 10%, transparent);
-}
-
-.mobile-nav .logo {
-  text-decoration: none;
 }
 
 .mobile-menu {
