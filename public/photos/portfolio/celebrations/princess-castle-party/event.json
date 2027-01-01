@@ -1,0 +1,13 @@
+{
+  "title": "Princess Castle Party",
+  "description": "A backyard turned royal court. A pink castle stands on the patio steps between two pastel balloon garlands, with princess cutouts on either side and a rack of dress-up gowns in the archway. The long table runs pink linen and tulle under an iridescent runner, with castle-shaped tiered stands, peonies in glass bowls, a tiara on every plate, and ball-gown cookies hung on their own miniature clothes rack.",
+  "order": 25,
+  "cover": "pink-castle-balloon-garland.jpg",
+  "alt": {
+    "pink-castle-balloon-garland.jpg": "A pink inflatable castle on patio steps, flanked by pastel balloon garlands and princess cutouts, with a rack of dress-up gowns in the archway",
+    "castle-centerpiece-long-table.jpg": "A long outdoor table in pink linen and tulle with castle-shaped tiered stands, peonies, and a tiara on each gold-rimmed plate",
+    "tiara-place-setting.jpg": "A rhinestone tiara on a blush plate with a gold lace rim, in front of pink and lavender peonies in a glass bowl",
+    "princess-dress-cookies.jpg": "Ball-gown sugar cookies on small hangers, individually wrapped and hung on a miniature white clothes rack",
+    "tulle-chair-bows.jpg": "A row of white chairs tied with pink tulle and satin bows along a pink outdoor party table"
+  }
+}
